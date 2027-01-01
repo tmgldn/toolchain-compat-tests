@@ -1,0 +1,29 @@
+{
+	"name": "nextjs",
+	"version": "0.1.0",
+	"private": true,
+	"scripts": {
+		"dev": "next dev",
+		"start": "next start",
+		"build": "next build && npm run inject-next-boilerplate-polyfill",
+		"inject-next-boilerplate-polyfill": "node scripts/inject-next-boilerplate-polyfill.ts"
+	},
+	"dependencies": {
+		"next": "16.5.3",
+		"react": "19.3.1",
+		"react-dom": "19.3.1"
+	},
+	"devDependencies": {
+		"@types/node": "^20",
+		"@types/react": "^19",
+		"@types/react-dom": "^19",
+		"typescript": "^5"
+	},
+	"browserslist": [
+		"chrome 48",
+		"firefox 44",
+		"ios_saf 10",
+		"safari 10",
+		"edge 12"
+	]
+}

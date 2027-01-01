@@ -1,0 +1,36 @@
+{
+	"name": "sveltekit",
+	"version": "0.0.1",
+	"private": true,
+	"type": "module",
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
+	},
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build && npm run inject-svelte-polyfill",
+		"inject-svelte-polyfill": "node scripts/inject-svelte-polyfill.ts",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-auto": "^10.0.0",
+		"@sveltejs/adapter-static": "^4.0.3",
+		"@sveltejs/kit": "^3.5.3",
+		"@sveltejs/vite-plugin-svelte": "^7.3.3",
+		"svelte": "^5.63.0",
+		"svelte-check": "^4.8.1",
+		"typescript": "^6.0.3",
+		"vite": "^8.4.5"
+	},
+	"browserslist": [
+		"chrome 48",
+		"firefox 44",
+		"ios_saf 10",
+		"safari 10",
+		"edge 12"
+	]
+}

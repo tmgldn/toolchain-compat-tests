@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="generator" content="Astro v7.5.5"><title>Counter</title><style>body{color:#1a1a1a;max-width:40rem;margin:2rem auto;padding:0 1rem;font-family:system-ui,sans-serif}h1{font-size:1.5rem}p{font-size:1.25rem}button{color:inherit;cursor:pointer;background:#fff;border:1px solid #1a1a1a;border-radius:6px;padding:.5rem 1rem;font-family:inherit;font-size:1rem}button:hover{background:#f4f4f4}
+</style></head><body><main><h1>Counter</h1><p id="count">Count: 0</p><button id="increment" type="button">Increment</button></main><script>
+			const countEl = document.getElementById("count");
+			const button = document.getElementById("increment");
+			let count = 0;
+
+			button.addEventListener("click", () => {
+				count += 1;
+				countEl.textContent = `Count: ${count}`;
+			});
+		</script></body></html>

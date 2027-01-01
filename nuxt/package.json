@@ -1,0 +1,31 @@
+{
+	"name": "nuxt",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"build": "nuxt build",
+		"dev": "nuxt dev",
+		"generate": "nuxt generate && npm run strip-esm && npm run inject-nuxt-boilerplate-polyfill",
+		"strip-esm": "node scripts/strip-esm.ts",
+		"inject-nuxt-boilerplate-polyfill": "node scripts/inject-nuxt-boilerplate-polyfill.ts",
+		"preview": "nuxt preview",
+		"postinstall": "nuxt prepare"
+	},
+	"dependencies": {
+		"nuxt": "^4.7.1",
+		"vue": "^3.5.48",
+		"vue-router": "^5.7.7"
+	},
+	"browserslist": [
+		"chrome 48",
+		"firefox 44",
+		"ios_saf 10",
+		"safari 10",
+		"edge 12"
+	],
+	"devDependencies": {
+		"@teages/nuxt-legacy": "^3.0.1",
+		"@vitejs/plugin-legacy": "^8.2.7",
+		"terser": "^5.51.4"
+	}
+}

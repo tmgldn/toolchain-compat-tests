@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Counters</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        margin: 2rem auto;
+        max-width: 40rem;
+        padding: 0 1rem;
+        color: #1a1a1a;
+      }
+      *, *::before, *::after {
+          box-sizing: border-box;
+      }
+      h1 {
+        font-size: 1.5rem;
+      }
+      ul {
+        display: flex;
+        list-style: none;
+        padding: 0;
+        flex-wrap: wrap;
+      }
+      li {
+        display: block;
+        width: 34%;
+        padding: 1rem;
+        flex: 1 0 auto;
+      }
+      li:nth-child(2n) {
+        margin-left: 1rem;
+      }
+      a {
+        color: #0b5fff;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      code {
+        background: #f4f4f4;
+        padding: 0.1rem 0.3rem;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 style="margin-top:0">Counters</h1>
+    <ul>
+      <li>
+        <a href="nextjs/index.html">Next.js 16</a>
+      </li>
+      <li>
+        <a href="astro/index.html">Astro 7</a>
+      </li>
+      <li>
+        <a href="sveltekit/index.html">SvelteKit 3</a>
+      </li>
+      <li>
+        <a href="nuxt/index.html">Nuxt 4</a>
+      </li>
+    </ul>
+  </body>
+</html>
